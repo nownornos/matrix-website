@@ -1,0 +1,133 @@
+---
+import LayoutEn from '../../layouts/LayoutEn.astro';
+---
+
+<LayoutEn title="Careers - Matrix Translation Service">
+  <section class="page-hero">
+    <div class="container">
+      <h1>Careers</h1>
+      <p>Join Matrix Translation and grow with a professional team</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Why Join Us</h2>
+      <p class="section-subtitle">We value every translator's expertise and offer flexible collaboration with continuous growth opportunities</p>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-emoji">📋</div>
+          <h3>Stable Projects</h3>
+          <p>Long-term clients across pharmaceutical, legal, gaming, and more — consistent project flow</p>
+        </div>
+        <div class="card">
+          <div class="card-emoji">📚</div>
+          <h3>Terminology Support</h3>
+          <p>Dedicated terminology databases for every project, reducing research time and boosting efficiency</p>
+        </div>
+        <div class="card">
+          <div class="card-emoji">🤝</div>
+          <h3>Flexible Collaboration</h3>
+          <p>Full-time / part-time / project-based — remote work supported, compensated by actual output</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Open Positions</h2>
+      <p class="section-subtitle">We're looking for talented translators to join our team</p>
+      <div class="positions-list">
+        <div class="position-card">
+          <div class="position-header">
+            <h3>Japanese-Chinese Translator (Part-time / Full-time)</h3>
+            <span class="position-tag">Urgent</span>
+          </div>
+          <div class="position-details">
+            <span>📍 Remote</span>
+            <span>💼 Full-time / Part-time</span>
+          </div>
+          <p>Responsible for JP-CN/CN-JP translation projects in pharmaceutical, patent, and mechanical fields. JLPT N1 or equivalent required, 3+ years translation experience.</p>
+        </div>
+        <div class="position-card">
+          <div class="position-header">
+            <h3>English-Chinese Translator (Part-time / Full-time)</h3>
+            <span class="position-tag">Urgent</span>
+          </div>
+          <div class="position-details">
+            <span>📍 Remote</span>
+            <span>💼 Full-time / Part-time</span>
+          </div>
+          <p>Responsible for EN-CN/CN-EN translation projects in legal, gaming, and IT fields. TEM-8 or equivalent required, 3+ years translation experience.</p>
+        </div>
+        <div class="position-card">
+          <div class="position-header">
+            <h3>Japanese / English Interpreter</h3>
+          </div>
+          <div class="position-details">
+            <span>📍 Hangzhou / Remote</span>
+            <span>💼 Project-based</span>
+          </div>
+          <p>On-site and online interpretation for business meetings, technical exchanges, and more. Requires extensive interpretation experience and quick reflexes.</p>
+        </div>
+        <div class="position-card">
+          <div class="position-header">
+            <h3>AI Post-Editor (PE)</h3>
+          </div>
+          <div class="position-details">
+            <span>📍 Remote</span>
+            <span>💼 Part-time</span>
+          </div>
+          <p>Review and correct AI translation output. Requires strong language skills and domain knowledge to quickly identify and fix AI translation errors.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">How to Apply</h2>
+      <p class="section-subtitle">Submit your application through either of the following methods</p>
+      <div class="apply-methods">
+        <a href="mailto:trans@matrix-t.com?subject=Translator Application" class="apply-card">
+          <div class="apply-icon">📧</div>
+          <h3>Email Application</h3>
+          <p>Send your resume to trans@matrix-t.com<br/>Subject: Translator Application - Language Pair - Name</p>
+        </a>
+        <a href="https://ecnpkog6edq0.feishu.cn/share/base/form/shrcnAAFqw2rHOGmHpZfhU9zEhb" target="_blank" rel="noopener" class="apply-card">
+          <div class="apply-icon">📱</div>
+          <h3>Feishu Form</h3>
+          <p>Via Matrix Recruitment Feishu App<br/>Fill out the translator information form online</p>
+        </a>
+      </div>
+      <div class="apply-note">
+        <p>📌 Please provide: Name, language pair, specialization fields, translation certifications, relevant experience, preferred collaboration mode</p>
+      </div>
+    </div>
+  </section>
+</LayoutEn>
+
+<style>
+  .page-hero { background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%); padding: 80px 0 60px; color: white; text-align: center; }
+  .page-hero h1 { font-size: 2.5rem; margin-bottom: 12px; }
+  .page-hero p { font-size: 1.1rem; opacity: 0.85; }
+  .card-emoji { font-size: 2.2rem; margin-bottom: 12px; text-align: center; }
+  .card h3 { text-align: center; color: var(--color-primary); margin-bottom: 10px; }
+  .card p { color: var(--color-text-light); text-align: center; font-size: 0.93rem; }
+  .positions-list { display: flex; flex-direction: column; gap: 16px; max-width: 700px; margin: 0 auto; }
+  .position-card { background: white; padding: 24px; border-radius: var(--radius); box-shadow: var(--shadow-sm); border: 1px solid var(--color-border); }
+  .position-header { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+  .position-header h3 { font-size: 1.1rem; color: var(--color-primary); margin: 0; }
+  .position-tag { background: var(--color-accent); color: white; padding: 3px 10px; border-radius: 50px; font-size: 0.75rem; font-weight: 500; }
+  .position-details { display: flex; gap: 16px; margin-bottom: 10px; font-size: 0.85rem; color: var(--color-text-muted); }
+  .position-card p { font-size: 0.93rem; color: var(--color-text-light); }
+  .apply-methods { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 700px; margin: 0 auto 24px; }
+  .apply-card { background: white; padding: 32px; border-radius: var(--radius); box-shadow: var(--shadow-sm); border: 1px solid var(--color-border); text-align: center; transition: all var(--transition); color: inherit; }
+  .apply-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); color: inherit; }
+  .apply-icon { font-size: 2.2rem; margin-bottom: 12px; }
+  .apply-card h3 { color: var(--color-primary); margin-bottom: 8px; }
+  .apply-card p { font-size: 0.9rem; color: var(--color-text-light); line-height: 1.6; }
+  .apply-note { text-align: center; font-size: 0.9rem; color: var(--color-text-light); background: var(--color-bg-alt); padding: 16px 24px; border-radius: var(--radius); max-width: 700px; margin: 0 auto; border-left: 4px solid var(--color-primary-light); }
+  @media (max-width: 768px) { .page-hero h1 { font-size: 1.8rem; } .apply-methods { grid-template-columns: 1fr; } }
+</style>

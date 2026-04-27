@@ -1,0 +1,253 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="关于矩阵 - 杭州矩阵翻译服务有限公司">
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>关于矩阵翻译</h1>
+      <p>以矩阵翻译法为核，品质与效率兼得</p>
+    </div>
+  </section>
+
+  <!-- Company Intro -->
+  <section class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <h2>杭州矩阵翻译服务有限公司</h2>
+          <p>成立于2016年，杭州矩阵翻译服务有限公司专注于日语、英语的笔译和口译业务，以及基于独有AI模型的译后编辑业务。</p>
+          <p>我们已为多家国内外大型企业和单位提供超过 <strong>1亿字</strong> 的翻译服务，涉及医药、专利、机械、汽车、电子、化工、生物、服装、法律、文化、旅游等多个领域。</p>
+          <p>公司主打"矩阵翻译法"，打破了翻译行业中品质和速度"鱼与熊掌不可兼得"的壁垒，通过对稿件性质分类，实现品质和效率兼得。</p>
+        </div>
+        <div class="about-highlight">
+          <div class="highlight-card">
+            <div class="highlight-number">1亿+</div>
+            <div class="highlight-label">累计翻译字数</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-number">10年+</div>
+            <div class="highlight-label">深耕翻译行业</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-number">12+</div>
+            <div class="highlight-label">专业领域覆盖</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-number">3种</div>
+            <div class="highlight-label">工作语言</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Matrix Method -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">矩阵翻译法</h2>
+      <p class="section-subtitle">我们的核心方法论 — 四大原则确保交付品质</p>
+      <div class="method-timeline">
+        <div class="method-item">
+          <div class="method-step">1</div>
+          <div class="method-content">
+            <h3>术语先行</h3>
+            <p>翻译开始前，先提取并建立项目专属术语库。所有译员统一参考同一术语标准，从源头消除不一致，减少后期返工。</p>
+          </div>
+        </div>
+        <div class="method-item">
+          <div class="method-step">2</div>
+          <div class="method-content">
+            <h3>严选译员</h3>
+            <p>由严格筛选的行业资深翻译员进行翻译，确保译员具备扎实的语言功底和丰富的领域经验。</p>
+          </div>
+        </div>
+        <div class="method-item">
+          <div class="method-step">3</div>
+          <div class="method-content">
+            <h3>资深校对</h3>
+            <p>由超过10年经验的资深校对人员审校，逐句对照原文检查，确保译文准确、通顺、专业。</p>
+          </div>
+        </div>
+        <div class="method-item">
+          <div class="method-step">4</div>
+          <div class="method-content">
+            <h3>专家精校</h3>
+            <p>由各行业专家进行最终精校，确保译文的专业性。AI是工具，人是品质的最终守门人。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Advantage -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">AI + 人的协同优势</h2>
+      <p class="section-subtitle">不排斥AI，也不盲从AI，让AI和人工各司其职</p>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-emoji">⚡</div>
+          <h3>速度提升</h3>
+          <p>AI初译 + 人工精修，相比纯人工翻译效率提升30%-50%，不牺牲品质</p>
+        </div>
+        <div class="card">
+          <div class="card-emoji">💰</div>
+          <h3>成本降低</h3>
+          <p>AIPE按编辑量计费，编辑越少费用越低，最高可节省70%翻译成本</p>
+        </div>
+        <div class="card">
+          <div class="card-emoji">🎯</div>
+          <h3>品质保障</h3>
+          <p>AI负责效率，人负责品质。人工终审确保每一份交付物达到专业标准</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-hero {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+    padding: 80px 0 60px;
+    color: white;
+    text-align: center;
+  }
+
+  .page-hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+  }
+
+  .page-hero p {
+    font-size: 1.1rem;
+    opacity: 0.85;
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  .about-text h2 {
+    font-size: 1.8rem;
+    color: var(--color-primary);
+    margin-bottom: 20px;
+  }
+
+  .about-text p {
+    color: var(--color-text-light);
+    margin-bottom: 16px;
+    line-height: 1.8;
+  }
+
+  .about-highlight {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .highlight-card {
+    background: var(--color-bg-alt);
+    padding: 24px;
+    border-radius: var(--radius);
+    text-align: center;
+    border: 1px solid var(--color-border);
+  }
+
+  .highlight-number {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color-primary);
+  }
+
+  .highlight-label {
+    font-size: 0.85rem;
+    color: var(--color-text-light);
+    margin-top: 4px;
+  }
+
+  /* Method Timeline */
+  .method-timeline {
+    max-width: 700px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .method-timeline::before {
+    content: '';
+    position: absolute;
+    left: 24px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--color-border);
+  }
+
+  .method-item {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 32px;
+    position: relative;
+  }
+
+  .method-step {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    background: var(--color-primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: 700;
+    z-index: 1;
+  }
+
+  .method-content {
+    padding-top: 8px;
+  }
+
+  .method-content h3 {
+    font-size: 1.15rem;
+    color: var(--color-primary);
+    margin-bottom: 8px;
+  }
+
+  .method-content p {
+    font-size: 0.93rem;
+    color: var(--color-text-light);
+    line-height: 1.7;
+  }
+
+  .card-emoji {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+    text-align: center;
+  }
+
+  .card h3 {
+    text-align: center;
+    color: var(--color-primary);
+    margin-bottom: 10px;
+  }
+
+  .card p {
+    color: var(--color-text-light);
+    text-align: center;
+    font-size: 0.93rem;
+  }
+
+  @media (max-width: 768px) {
+    .page-hero h1 { font-size: 1.8rem; }
+    .about-grid {
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+  }
+</style>

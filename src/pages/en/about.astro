@@ -1,0 +1,128 @@
+---
+import LayoutEn from '../../layouts/LayoutEn.astro';
+---
+
+<LayoutEn title="About Us - Matrix Translation Service">
+  <section class="page-hero">
+    <div class="container">
+      <h1>About Matrix Translation</h1>
+      <p>The Matrix Translation Method — Quality meets efficiency</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <h2>Matrix Translation Service Co., Ltd.</h2>
+          <p>Founded in 2016, Matrix Translation Service Co., Ltd. specializes in Japanese and English document translation, interpretation, and AI-powered post-editing services.</p>
+          <p>We have provided translation services exceeding <strong>100 million characters</strong> for numerous domestic and international enterprises, covering pharmaceuticals, patents, machinery, automotive, electronics, chemicals, biotechnology, apparel, legal, culture, tourism, and more.</p>
+          <p>Our signature "Matrix Translation Method" breaks the traditional industry barrier between quality and speed, achieving both through intelligent project classification and process optimization.</p>
+        </div>
+        <div class="about-highlight">
+          <div class="highlight-card">
+            <div class="highlight-number">100M+</div>
+            <div class="highlight-label">Characters Translated</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-number">10+ Yrs</div>
+            <div class="highlight-label">Industry Experience</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-number">12+</div>
+            <div class="highlight-label">Industry Sectors</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-number">3</div>
+            <div class="highlight-label">Working Languages</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">The Matrix Translation Method</h2>
+      <p class="section-subtitle">Our core methodology — Four principles ensuring delivery quality</p>
+      <div class="method-timeline">
+        <div class="method-item">
+          <div class="method-step">1</div>
+          <div class="method-content">
+            <h3>Terminology First</h3>
+            <p>Before translation begins, we extract and build a project-specific terminology database. All translators reference the same terminology standards, eliminating inconsistencies from the source and reducing rework.</p>
+          </div>
+        </div>
+        <div class="method-item">
+          <div class="method-step">2</div>
+          <div class="method-content">
+            <h3>Rigorous Translator Selection</h3>
+            <p>Translations are performed by carefully vetted, industry-experienced senior translators, ensuring solid language skills and rich domain expertise.</p>
+          </div>
+        </div>
+        <div class="method-item">
+          <div class="method-step">3</div>
+          <div class="method-content">
+            <h3>Senior Proofreading</h3>
+            <p>Reviewed by senior proofreaders with over 10 years of experience, line-by-line comparison against the source ensures accuracy, fluency, and professionalism.</p>
+          </div>
+        </div>
+        <div class="method-item">
+          <div class="method-step">4</div>
+          <div class="method-content">
+            <h3>Expert Final Review</h3>
+            <p>Final precision review by industry experts ensures professional accuracy. AI is a tool — humans are the ultimate gatekeepers of quality.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">AI + Human Synergy</h2>
+      <p class="section-subtitle">Neither rejecting AI nor blindly following it — letting each do what they do best</p>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-emoji">⚡</div>
+          <h3>Speed Boost</h3>
+          <p>AI initial translation + human refinement increases efficiency by 30-50% compared to pure human translation, without sacrificing quality</p>
+        </div>
+        <div class="card">
+          <div class="card-emoji">💰</div>
+          <h3>Cost Reduction</h3>
+          <p>AIPE pricing based on editing volume — less editing means lower cost, with savings up to 70%</p>
+        </div>
+        <div class="card">
+          <div class="card-emoji">🎯</div>
+          <h3>Quality Assurance</h3>
+          <p>AI handles efficiency, humans handle quality. Final human review ensures every deliverable meets professional standards</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</LayoutEn>
+
+<style>
+  .page-hero { background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%); padding: 80px 0 60px; color: white; text-align: center; }
+  .page-hero h1 { font-size: 2.5rem; margin-bottom: 12px; }
+  .page-hero p { font-size: 1.1rem; opacity: 0.85; }
+  .about-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 60px; align-items: center; }
+  .about-text h2 { font-size: 1.8rem; color: var(--color-primary); margin-bottom: 20px; }
+  .about-text p { color: var(--color-text-light); margin-bottom: 16px; line-height: 1.8; }
+  .about-highlight { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .highlight-card { background: var(--color-bg-alt); padding: 24px; border-radius: var(--radius); text-align: center; border: 1px solid var(--color-border); }
+  .highlight-number { font-size: 2rem; font-weight: 700; color: var(--color-primary); }
+  .highlight-label { font-size: 0.85rem; color: var(--color-text-light); margin-top: 4px; }
+  .method-timeline { max-width: 700px; margin: 0 auto; position: relative; }
+  .method-timeline::before { content: ''; position: absolute; left: 24px; top: 0; bottom: 0; width: 2px; background: var(--color-border); }
+  .method-item { display: flex; gap: 24px; margin-bottom: 32px; position: relative; }
+  .method-step { flex-shrink: 0; width: 48px; height: 48px; background: var(--color-primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; font-weight: 700; z-index: 1; }
+  .method-content { padding-top: 8px; }
+  .method-content h3 { font-size: 1.15rem; color: var(--color-primary); margin-bottom: 8px; }
+  .method-content p { font-size: 0.93rem; color: var(--color-text-light); line-height: 1.7; }
+  .card-emoji { font-size: 2.2rem; margin-bottom: 12px; text-align: center; }
+  .card h3 { text-align: center; color: var(--color-primary); margin-bottom: 10px; }
+  .card p { color: var(--color-text-light); text-align: center; font-size: 0.93rem; }
+  @media (max-width: 768px) { .page-hero h1 { font-size: 1.8rem; } .about-grid { grid-template-columns: 1fr; gap: 30px; } }
+</style>

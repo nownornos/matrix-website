@@ -1,0 +1,202 @@
+---
+import LayoutEn from '../../layouts/LayoutEn.astro';
+---
+
+<LayoutEn title="Original Products - Matrix Translation Service">
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Original Products</h1>
+      <p>Self-developed technology — empowering translation with quality and precision</p>
+    </div>
+  </section>
+
+  <!-- MTM Product -->
+  <section class="section">
+    <div class="container">
+      <div class="product-card">
+        <div class="product-logo-area">
+          <img src="/MTM.png" alt="MTM - Matrix Terminology Manager" class="product-logo" />
+        </div>
+        <div class="product-content">
+          <div class="product-badge">Self-Developed</div>
+          <h2>MTM</h2>
+          <h3>Matrix Terminology Manager</h3>
+          <div class="product-features">
+            <div class="feature-highlight">
+              <span class="feature-icon">🔍</span>
+              <div>
+                <h4>Automated Online Verification</h4>
+                <p>Automatically searches and traverses major professional websites to query and verify each terminology entry, ensuring accuracy and professionalism.</p>
+              </div>
+            </div>
+            <div class="feature-highlight">
+              <span class="feature-icon">🛡️</span>
+              <div>
+                <h4>Eliminating AI Hallucinations</h4>
+                <p>Eliminates the problem of AI arbitrarily fabricating terms during translation, laying a solid foundation for the subsequent formal translation process.</p>
+              </div>
+            </div>
+            <div class="feature-highlight">
+              <span class="feature-icon">⚡</span>
+              <div>
+                <h4>Boosting Accuracy & Efficiency</h4>
+                <p>Significantly improves both accuracy and efficiency, whether for human translation or AI Post-Editing (AIPE).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DTA Product -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="product-card reverse">
+        <div class="product-logo-area">
+          <img src="/DTA.png" alt="DTA - Darwin Translation Assistant" class="product-logo" />
+        </div>
+        <div class="product-content">
+          <div class="product-badge">Self-Developed</div>
+          <h2>DTA</h2>
+          <h3>Darwin Translation Assistant</h3>
+          <div class="product-features">
+            <div class="feature-highlight">
+              <span class="feature-icon">🧬</span>
+              <div>
+                <h4>Survival of the Fittest, Self-Evolution</h4>
+                <p>Leveraging our proprietary AI models and software systems to achieve survival of the fittest and self-evolution during AI translation, ultimately delivering the highest-quality AI output.</p>
+              </div>
+            </div>
+            <div class="feature-highlight">
+              <span class="feature-icon">🔄</span>
+              <div>
+                <h4>Cross-Comparison</h4>
+                <p>Reduces errors and AI hallucinations in the translation process through cross-comparison of multiple outputs.</p>
+              </div>
+            </div>
+            <div class="feature-highlight">
+              <span class="feature-icon">🤝</span>
+              <div>
+                <h4>MTM Synergy</h4>
+                <p>Works in synergy with MTM to further reduce errors and hallucinations in AI translation — a dual quality guarantee.</p>
+              </div>
+            </div>
+          </div>
+          <div class="product-advantage">
+            <strong>Core Advantage:</strong> Cross-comparison and self-evolution — drastically reducing errors and AI hallucinations in translation.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Synergy -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">MTM + DTA Synergy</h2>
+      <p class="section-subtitle">Terminology management first, evolutionary translation last — two powerful tools working together for all-around quality assurance</p>
+      <div class="synergy-flow">
+        <div class="synergy-step">
+          <div class="synergy-icon">📚</div>
+          <h4>MTM Terminology</h4>
+          <p>Online verification<br/>Eliminating AI hallucinations</p>
+        </div>
+        <div class="synergy-arrow">→</div>
+        <div class="synergy-step">
+          <div class="synergy-icon">🧬</div>
+          <h4>DTA Evolution</h4>
+          <p>Cross-comparison<br/>Self-evolution & selection</p>
+        </div>
+        <div class="synergy-arrow">→</div>
+        <div class="synergy-step">
+          <div class="synergy-icon">✅</div>
+          <h4>Premium Output</h4>
+          <p>Dual guarantee<br/>Precise & professional</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</LayoutEn>
+
+<style>
+  .page-hero {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+    padding: 80px 0 60px;
+    color: white;
+    text-align: center;
+  }
+  .page-hero h1 { font-size: 2.5rem; margin-bottom: 12px; }
+  .page-hero p { font-size: 1.1rem; opacity: 0.85; }
+
+  .product-card {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 48px;
+    align-items: start;
+    background: white;
+    border-radius: var(--radius);
+    padding: 48px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--color-border);
+  }
+  .product-card.reverse { grid-template-columns: 1fr 280px; }
+  .product-card.reverse .product-logo-area { order: 2; }
+  .product-card.reverse .product-content { order: 1; }
+
+  .product-logo-area { display: flex; align-items: center; justify-content: center; padding: 24px; }
+  .product-logo { max-width: 220px; height: auto; }
+
+  .product-badge {
+    display: inline-block;
+    background: var(--color-primary-light);
+    color: white;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 3px 12px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+  }
+
+  .product-content h2 { font-size: 2.2rem; color: var(--color-primary); margin-bottom: 4px; letter-spacing: 2px; }
+  .product-content h3 { font-size: 1rem; color: var(--color-text-light); font-weight: 400; margin-bottom: 28px; }
+
+  .product-features { display: flex; flex-direction: column; gap: 20px; }
+  .feature-highlight { display: flex; gap: 16px; align-items: flex-start; }
+  .feature-icon {
+    font-size: 1.5rem; flex-shrink: 0; width: 44px; height: 44px;
+    background: var(--color-bg-alt); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .feature-highlight h4 { font-size: 1rem; color: var(--color-text); margin-bottom: 4px; }
+  .feature-highlight p { font-size: 0.93rem; color: var(--color-text-light); line-height: 1.7; }
+
+  .product-advantage {
+    margin-top: 24px; padding: 16px 20px;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+    color: white; border-radius: var(--radius); font-size: 0.95rem; line-height: 1.7;
+  }
+
+  .synergy-flow { display: flex; align-items: center; justify-content: center; gap: 24px; flex-wrap: wrap; }
+  .synergy-step {
+    background: white; border: 2px solid var(--color-border); border-radius: var(--radius);
+    padding: 28px 24px; text-align: center; min-width: 180px; transition: all var(--transition);
+  }
+  .synergy-step:hover { border-color: var(--color-primary-light); box-shadow: var(--shadow-md); transform: translateY(-4px); }
+  .synergy-icon { font-size: 2rem; margin-bottom: 12px; }
+  .synergy-step h4 { font-size: 1rem; color: var(--color-primary); margin-bottom: 8px; }
+  .synergy-step p { font-size: 0.88rem; color: var(--color-text-light); line-height: 1.6; }
+  .synergy-arrow { font-size: 1.5rem; color: var(--color-primary-light); font-weight: 700; }
+
+  @media (max-width: 768px) {
+    .page-hero h1 { font-size: 1.8rem; }
+    .product-card, .product-card.reverse { grid-template-columns: 1fr; padding: 28px; }
+    .product-card.reverse .product-logo-area { order: 0; }
+    .product-card.reverse .product-content { order: 0; }
+    .product-logo-area { padding: 12px; }
+    .product-logo { max-width: 160px; }
+    .synergy-flow { gap: 16px; }
+    .synergy-arrow { display: none; }
+  }
+</style>

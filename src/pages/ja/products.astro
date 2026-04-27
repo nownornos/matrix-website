@@ -1,0 +1,202 @@
+---
+import LayoutJa from '../../layouts/LayoutJa.astro';
+---
+
+<LayoutJa title="独自製品 - マトリックス翻訳サービス">
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>独自製品</h1>
+      <p>自社開発により、翻訳を支援——技術で品質を守る</p>
+    </div>
+  </section>
+
+  <!-- MTM Product -->
+  <section class="section">
+    <div class="container">
+      <div class="product-card">
+        <div class="product-logo-area">
+          <img src="/MTM.png" alt="MTM - Matrix Terminology Manager" class="product-logo" />
+        </div>
+        <div class="product-content">
+          <div class="product-badge">自社開発</div>
+          <h2>MTM</h2>
+          <h3>Matrix Terminology Manager · マトリックス用語マネージャー</h3>
+          <div class="product-features">
+            <div class="feature-highlight">
+              <span class="feature-icon">🔍</span>
+              <div>
+                <h4>自動オンライン検証</h4>
+                <p>自動的にインターネット上の主要な専門サイトを巡回し、各用語を照会・検証することで、可能な限り正確で専門的な用語を確保します。</p>
+              </div>
+            </div>
+            <div class="feature-highlight">
+              <span class="feature-icon">🛡️</span>
+              <div>
+                <h4>AIハルシネーションの排除</h4>
+                <p>翻訳過程でAIが勝手に作り上げるハルシネーション（幻覚）問題を排除し、その後の正式な翻訳プロセスの確固たる基盤を築きます。</p>
+              </div>
+            </div>
+            <div class="feature-highlight">
+              <span class="feature-icon">⚡</span>
+              <div>
+                <h4>精度と効率の向上</h4>
+                <p>人間による翻訳であれ、AIポストエディット（AIPE）であれ、精度と効率を大幅に向上させます。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DTA Product -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="product-card reverse">
+        <div class="product-logo-area">
+          <img src="/DTA.png" alt="DTA - Darwin Translation Assistant" class="product-logo" />
+        </div>
+        <div class="product-content">
+          <div class="product-badge">自社開発</div>
+          <h2>DTA</h2>
+          <h3>Darwin Translation Assistant · ダーウィン翻訳大臣</h3>
+          <div class="product-features">
+            <div class="feature-highlight">
+              <span class="feature-icon">🧬</span>
+              <div>
+                <h4>適者生存・自主進化</h4>
+                <p>自社開発のAIモデルとソフトウェアシステムを活用し、AI翻訳プロセスにおける適者生存・自主進化を実現し、最終的に最も高品質なAI翻訳文を出力します。</p>
+              </div>
+            </div>
+            <div class="feature-highlight">
+              <span class="feature-icon">🔄</span>
+              <div>
+                <h4>クロス比較</h4>
+                <p>クロス比較により、翻訳プロセス中のAIの誤りやハルシネーション問題を削減します。</p>
+              </div>
+            </div>
+            <div class="feature-highlight">
+              <span class="feature-icon">🤝</span>
+              <div>
+                <h4>MTMとの協調</h4>
+                <p>MTMと協調して動作することで、AI翻訳の誤りやハルシネーション問題をさらに削減——二重の品質保証を実現します。</p>
+              </div>
+            </div>
+          </div>
+          <div class="product-advantage">
+            <strong>コアアドバンテージ：</strong>クロス比較、自主進化。AI翻訳における誤りとハルシネーションを大幅に削減。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Synergy -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">MTM + DTA 協調効果</h2>
+      <p class="section-subtitle">用語管理が先導、進化翻訳が殿——二つの強力なツールが協調し、翻訳品質を全面的に保障</p>
+      <div class="synergy-flow">
+        <div class="synergy-step">
+          <div class="synergy-icon">📚</div>
+          <h4>MTM 用語検証</h4>
+          <p>オンライン検証<br/>AIハルシネーション排除</p>
+        </div>
+        <div class="synergy-arrow">→</div>
+        <div class="synergy-step">
+          <div class="synergy-icon">🧬</div>
+          <h4>DTA 進化翻訳</h4>
+          <p>クロス比較<br/>自主進化・選択</p>
+        </div>
+        <div class="synergy-arrow">→</div>
+        <div class="synergy-step">
+          <div class="synergy-icon">✅</div>
+          <h4>高品質な翻訳</h4>
+          <p>二重の保証<br/>正確かつ専門的</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</LayoutJa>
+
+<style>
+  .page-hero {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+    padding: 80px 0 60px;
+    color: white;
+    text-align: center;
+  }
+  .page-hero h1 { font-size: 2.5rem; margin-bottom: 12px; }
+  .page-hero p { font-size: 1.1rem; opacity: 0.85; }
+
+  .product-card {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 48px;
+    align-items: start;
+    background: white;
+    border-radius: var(--radius);
+    padding: 48px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--color-border);
+  }
+  .product-card.reverse { grid-template-columns: 1fr 280px; }
+  .product-card.reverse .product-logo-area { order: 2; }
+  .product-card.reverse .product-content { order: 1; }
+
+  .product-logo-area { display: flex; align-items: center; justify-content: center; padding: 24px; }
+  .product-logo { max-width: 220px; height: auto; }
+
+  .product-badge {
+    display: inline-block;
+    background: var(--color-primary-light);
+    color: white;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 3px 12px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+  }
+
+  .product-content h2 { font-size: 2.2rem; color: var(--color-primary); margin-bottom: 4px; letter-spacing: 2px; }
+  .product-content h3 { font-size: 1rem; color: var(--color-text-light); font-weight: 400; margin-bottom: 28px; }
+
+  .product-features { display: flex; flex-direction: column; gap: 20px; }
+  .feature-highlight { display: flex; gap: 16px; align-items: flex-start; }
+  .feature-icon {
+    font-size: 1.5rem; flex-shrink: 0; width: 44px; height: 44px;
+    background: var(--color-bg-alt); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .feature-highlight h4 { font-size: 1rem; color: var(--color-text); margin-bottom: 4px; }
+  .feature-highlight p { font-size: 0.93rem; color: var(--color-text-light); line-height: 1.7; }
+
+  .product-advantage {
+    margin-top: 24px; padding: 16px 20px;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+    color: white; border-radius: var(--radius); font-size: 0.95rem; line-height: 1.7;
+  }
+
+  .synergy-flow { display: flex; align-items: center; justify-content: center; gap: 24px; flex-wrap: wrap; }
+  .synergy-step {
+    background: white; border: 2px solid var(--color-border); border-radius: var(--radius);
+    padding: 28px 24px; text-align: center; min-width: 180px; transition: all var(--transition);
+  }
+  .synergy-step:hover { border-color: var(--color-primary-light); box-shadow: var(--shadow-md); transform: translateY(-4px); }
+  .synergy-icon { font-size: 2rem; margin-bottom: 12px; }
+  .synergy-step h4 { font-size: 1rem; color: var(--color-primary); margin-bottom: 8px; }
+  .synergy-step p { font-size: 0.88rem; color: var(--color-text-light); line-height: 1.6; }
+  .synergy-arrow { font-size: 1.5rem; color: var(--color-primary-light); font-weight: 700; }
+
+  @media (max-width: 768px) {
+    .page-hero h1 { font-size: 1.8rem; }
+    .product-card, .product-card.reverse { grid-template-columns: 1fr; padding: 28px; }
+    .product-card.reverse .product-logo-area { order: 0; }
+    .product-card.reverse .product-content { order: 0; }
+    .product-logo-area { padding: 12px; }
+    .product-logo { max-width: 160px; }
+    .synergy-flow { gap: 16px; }
+    .synergy-arrow { display: none; }
+  }
+</style>

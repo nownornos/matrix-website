@@ -1,0 +1,86 @@
+---
+import LayoutEn from '../../layouts/LayoutEn.astro';
+---
+
+<LayoutEn title="Submission Successful - Matrix Translation Service">
+  <section class="page-hero">
+    <div class="container">
+      <h1>✓ Submission Successful</h1>
+      <p>Thank you for your inquiry, we'll get back to you soon</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="success-card">
+        <div class="success-icon">✅</div>
+        <h2>Your quote request has been submitted!</h2>
+        <p>We will respond within <strong>1 business day</strong> via email or phone. Please check your inbox.</p>
+        <div class="success-actions">
+          <a href="/en/" class="btn btn-primary">Back to Home</a>
+          <a href="/en/contact" class="btn btn-outline">Submit Another</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</LayoutEn>
+
+<style>
+  .page-hero {
+    background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+    padding: 80px 0 60px;
+    color: white;
+    text-align: center;
+  }
+
+  .page-hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+  }
+
+  .page-hero p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+  }
+
+  .success-card {
+    max-width: 560px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 60px 40px;
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+  }
+
+  .success-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+  }
+
+  .success-card h2 {
+    font-size: 1.5rem;
+    color: var(--color-text);
+    margin-bottom: 16px;
+  }
+
+  .success-card p {
+    font-size: 1rem;
+    color: var(--color-text-light);
+    line-height: 1.8;
+    margin-bottom: 32px;
+  }
+
+  .success-actions {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  @media (max-width: 768px) {
+    .page-hero h1 { font-size: 1.8rem; }
+    .success-card { padding: 40px 24px; }
+    .success-actions { flex-direction: column; align-items: center; }
+  }
+</style>
