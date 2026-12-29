@@ -1,0 +1,94 @@
+---
+import { pathFor, exactPath } from '../i18n/index.js';
+import Cta from '../components/Cta.astro';
+
+const { lang } = Astro.props;
+const h = lang.home;
+const contact = pathFor(lang.code, '/contact');
+const services = pathFor(lang.code, '/services');
+---
+
+<section class="hero">
+  <div class="hero-inner">
+    <span class="hero-badge">{h.badge}</span>
+    <h1>
+      {h.h1}
+      <span class="grad">{h.h1Accent}</span>
+    </h1>
+    <p class="hero-lead">{h.lead}</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href={contact}>{lang.ui.getQuote}</a>
+      <a class="btn btn-outline" href={services}>{lang.ui.viewServices}</a>
+    </div>
+    <div class="hero-stats">
+      {
+        h.stats.map((s) => (
+          <div>
+            <strong>{s.number}</strong>
+            <span>{s.label}</span>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">{h.servicesTitle}</h2>
+    <p class="section-subtitle">{h.servicesLead}</p>
+    <div class="grid-3">
+      {
+        h.cards.map((c) => {
+          const href = exactPath(lang, c.key);
+          return (
+            <div class="card">
+              <span class="card-icon" aria-hidden="true">
+                {c.icon}
+              </span>
+              <h3>{c.title}</h3>
+              <p>{c.desc}</p>
+              {href && (
+                <a class="card-link" href={href}>
+                  {lang.ui.learnMore}
+                </a>
+              )}
+            </div>
+          );
+        })
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">{h.whyTitle}</h2>
+    <p class="section-subtitle">{h.whyLead}</p>
+    <div class="grid-4">
+      {
+        h.methods.map((m, i) => (
+          <div class="card">
+            <span class="method-num" aria-hidden="true">
+              {String(i + 1).padStart(2, '0')}
+            </span>
+            <h3>{m.title}</h3>
+            <p>{m.desc}</p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">{h.fieldsTitle}</h2>
+    <p class="section-subtitle">{h.fieldsLead}</p>
+    <div class="chips">
+      {h.fields.map((f) => <span class="chip">{f}</span>)}
+    </div>
+  </div>
+</section>
+
+<Cta lang={lang} />

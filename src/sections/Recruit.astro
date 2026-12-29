@@ -1,0 +1,51 @@
+---
+import PageHero from '../components/PageHero.astro';
+
+const { lang, pageKey } = Astro.props;
+const r = lang.recruit;
+---
+
+<PageHero lang={lang} pageKey={pageKey} h1={r.h1} lead={r.lead} />
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">{r.positionsTitle}</h2>
+    <p class="section-subtitle">{r.positionsLead}</p>
+    <div class="grid-3">
+      {
+        r.positions.map((p) => (
+          <div class="card position-card">
+            <div class="meta">
+              <span>{p.tag}</span>
+            </div>
+            <h3>{p.title}</h3>
+            <p class="card-sub" style="margin-top:8px">
+              {p.location} · {p.type}
+            </p>
+            <p>{p.desc}</p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">{r.applyTitle}</h2>
+    <p class="section-subtitle">{r.applyLead}</p>
+    <div class="apply-grid">
+      <div class="card">
+        <span class="card-icon" aria-hidden="true">📧</span>
+        <h3>{r.emailTitle}</h3>
+        <p set:html={r.emailDesc}></p>
+      </div>
+      <div class="card">
+        <span class="card-icon" aria-hidden="true">💬</span>
+        <h3>{r.phoneTitle}</h3>
+        <p set:html={r.phoneDesc}></p>
+      </div>
+    </div>
+    <p class="notice">{r.note}</p>
+  </div>
+</section>

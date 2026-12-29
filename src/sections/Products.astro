@@ -1,0 +1,73 @@
+---
+import PageHero from '../components/PageHero.astro';
+import Cta from '../components/Cta.astro';
+import { pathFor } from '../i18n/index.js';
+
+const { lang, pageKey } = Astro.props;
+const p = lang.products;
+const products = [
+  { id: 'mtm', ...p.mtm },
+  { id: 'dta', ...p.dta },
+];
+---
+
+<PageHero lang={lang} pageKey={pageKey} h1={p.h1} lead={p.lead} />
+
+<section class="section">
+  <div class="container">
+    <div class="grid-2">
+      {
+        products.map((item) => (
+          <div class="card product-card">
+            <span class="card-badge">{item.badge}</span>
+            <h2 class="product-name">{item.name}</h2>
+            <p class="card-sub">{item.fullName}</p>
+            <p>{item.desc}</p>
+            <ul class="feature-list">
+              {item.features.map((f) => (
+                <li>
+                  <strong>
+                    <span aria-hidden="true">{f.icon}</span> {f.title}
+                  </strong>
+                  <span>{f.desc}</span>
+                </li>
+              ))}
+            </ul>
+            <div class="product-actions">
+              <a class="btn btn-primary" href={pathFor(lang.code, '/products/' + item.id)}>
+                {lang.ui.learnMore}
+              </a>
+              {item.link && (
+                <a class="btn btn-outline" href={item.link} target="_blank" rel="noopener">
+                  {item.linkLabel}
+                </a>
+              )}
+            </div>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">{p.synergyTitle}</h2>
+    <p class="section-subtitle">{p.synergyLead}</p>
+    <div class="grid-3">
+      {
+        p.synergy.map((x) => (
+          <div class="card">
+            <span class="card-icon" aria-hidden="true">
+              {x.icon}
+            </span>
+            <h3>{x.title}</h3>
+            <p>{x.desc}</p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<Cta lang={lang} />

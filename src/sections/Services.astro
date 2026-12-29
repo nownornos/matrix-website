@@ -1,0 +1,123 @@
+---
+import PageHero from '../components/PageHero.astro';
+import Cta from '../components/Cta.astro';
+import { exactPath, pathFor, landingsFor, LANGUAGES } from '../i18n/index.js';
+
+const { lang, pageKey } = Astro.props;
+const s = lang.services;
+const landings = landingsFor(lang);
+const langsWithLandings = LANGUAGES.filter((l) => landingsFor(l).length > 0);
+---
+
+<PageHero lang={lang} pageKey={pageKey} h1={s.h1} lead={s.lead} />
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">{s.pairsTitle}</h2>
+    <p class="section-subtitle">{s.pairsLead}</p>
+    <div class="grid-3">
+      {
+        s.pairs.map((p) => {
+          const href = exactPath(lang, p.key);
+          return (
+            <div class="card">
+              <span class="card-badge ltr">{p.direction}</span>
+              <h3>{p.title}</h3>
+              <p>{p.desc}</p>
+              {href && (
+                <a class="card-link" href={href}>
+                  {lang.ui.learnMore}
+                </a>
+              )}
+            </div>
+          );
+        })
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">{s.otherTitle}</h2>
+    <p class="section-subtitle">{s.otherLead}</p>
+    <div class="grid-3">
+      {
+        s.other.map((o) => {
+          const href = exactPath(lang, o.key);
+          return (
+            <div class="card">
+              <span class="card-icon" aria-hidden="true">
+                {o.icon}
+              </span>
+              <h3>{o.title}</h3>
+              <p>{o.desc}</p>
+              {href && (
+                <a class="card-link" href={href}>
+                  {lang.ui.learnMore}
+                </a>
+              )}
+            </div>
+          );
+        })
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">{s.flowTitle}</h2>
+    <ol class="steps" style="margin-top:38px">
+      {
+        s.flow.map((f) => (
+          <li>
+            <h3>
+              <span aria-hidden="true">{f.icon}</span> {f.title}
+            </h3>
+            <p>{f.desc}</p>
+          </li>
+        ))
+      }
+    </ol>
+    <p class="notice">{s.flowNote}</p>
+  </div>
+</section>
+
+{
+  landings.length > 0 ? (
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">{s.topicsTitle}</h2>
+        <p class="section-subtitle">{s.topicsLead}</p>
+        <div class="grid-3">
+          {landings.map((l) => (
+            <a class="card landing-card" href={pathFor(lang.code, l.key)}>
+              <span class="card-icon" aria-hidden="true">
+                {l.icon}
+              </span>
+              <h3>{l.label}</h3>
+              <p>{lang.landings[l.slug].lead}</p>
+              <span class="card-link">{lang.ui.learnMore}</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  ) : (
+    <section class="section section-alt">
+      <div class="container center-note">
+        <p>{lang.ui.serviceFallback}</p>
+        <div class="chips">
+          {langsWithLandings.map((l) => (
+            <a class="chip" href={pathFor(l.code, '/services')} hreflang={l.hreflang} lang={l.hreflang}>
+              {l.label}
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+<Cta lang={lang} />

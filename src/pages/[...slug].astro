@@ -1,0 +1,51 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Home from '../sections/Home.astro';
+import Services from '../sections/Services.astro';
+import Products from '../sections/Products.astro';
+import ProductDetail from '../sections/ProductDetail.astro';
+import About from '../sections/About.astro';
+import FaqPage from '../sections/FaqPage.astro';
+import Pricing from '../sections/Pricing.astro';
+import Contact from '../sections/Contact.astro';
+import ContactSuccess from '../sections/ContactSuccess.astro';
+import Recruit from '../sections/Recruit.astro';
+import Landing from '../sections/Landing.astro';
+import { allRoutes, getLanguage, LANDING_SLUGS } from '../i18n/index.js';
+
+export function getStaticPaths() {
+  return allRoutes().map((r) => ({
+    params: { slug: r.slug },
+    props: { langCode: r.langCode, key: r.key },
+  }));
+}
+
+const { langCode, key } = Astro.props;
+const lang = getLanguage(langCode);
+const meta = lang.meta[key];
+
+const isLanding = key.startsWith('/services/') && LANDING_SLUGS.includes(key.slice('/services/'.length));
+const isProductDetail = key === '/products/mtm' || key === '/products/dta';
+const title = isLanding ? lang.landings[key.slice('/services/'.length)].metaTitle : meta.title;
+const description = isLanding ? lang.landings[key.slice('/services/'.length)].metaDesc : meta.desc;
+---
+
+<Layout
+  lang={lang}
+  pageKey={key}
+  title={title}
+  description={description}
+  noindex={key === '/contact-success'}
+>
+  {key === '/' && <Home lang={lang} />}
+  {key === '/services' && <Services lang={lang} pageKey={key} />}
+  {key === '/products' && <Products lang={lang} pageKey={key} />}
+  {isProductDetail && <ProductDetail lang={lang} pageKey={key} />}
+  {key === '/about' && <About lang={lang} pageKey={key} />}
+  {key === '/faq' && <FaqPage lang={lang} pageKey={key} />}
+  {key === '/pricing' && <Pricing lang={lang} pageKey={key} />}
+  {key === '/contact' && <Contact lang={lang} pageKey={key} />}
+  {key === '/contact-success' && <ContactSuccess lang={lang} />}
+  {key === '/recruit' && <Recruit lang={lang} pageKey={key} />}
+  {isLanding && <Landing lang={lang} pageKey={key} />}
+</Layout>

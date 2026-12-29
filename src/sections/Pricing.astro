@@ -1,0 +1,58 @@
+---
+import PageHero from '../components/PageHero.astro';
+import Cta from '../components/Cta.astro';
+
+const { lang, pageKey } = Astro.props;
+const p = lang.pricing;
+---
+
+<PageHero lang={lang} pageKey={pageKey} h1={p.h1} lead={p.lead} />
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">{p.factorsTitle}</h2>
+    <p class="section-subtitle">{p.factorsLead}</p>
+    <div class="grid-3">
+      {
+        p.factors.map((x, i) => (
+          <div class="card">
+            <span class="method-num" aria-hidden="true">
+              {String(i + 1).padStart(2, '0')}
+            </span>
+            <h3>{x.title}</h3>
+            <p>{x.desc}</p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">{p.stepsTitle}</h2>
+    <ol class="steps" style="margin-top:38px">
+      {
+        p.steps.map((s) => (
+          <li>
+            <h3>{s.title}</h3>
+            <p>{s.desc}</p>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="card" style="max-width:900px;margin-inline:auto">
+      <h2 class="sub-title">{p.notesTitle}</h2>
+      <ul class="bullets">
+        {p.notes.map((n) => <li>{n}</li>)}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<Cta lang={lang} />

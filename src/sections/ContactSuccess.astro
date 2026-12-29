@@ -1,0 +1,15 @@
+---
+import { pathFor } from '../i18n/index.js';
+
+const { lang } = Astro.props;
+const s = lang.contact.success;
+---
+
+<section class="section">
+  <div class="container center-block">
+    <div style="font-size:3rem;line-height:1" aria-hidden="true">✅</div>
+    <h1 style="margin-top:18px">{s.h1}</h1>
+    <p>{s.lead}</p>
+    <a class="btn btn-primary" href={pathFor(lang.code, '/')}>{s.back}</a>
+  </div>
+</section>

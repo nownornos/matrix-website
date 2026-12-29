@@ -1,0 +1,37 @@
+---
+import { breadcrumbs } from '../seo.js';
+
+const { lang, pageKey, h1, lead } = Astro.props;
+const crumbs = breadcrumbs(lang, pageKey);
+const hasActions = Astro.slots.has('default');
+const last = crumbs.length - 1;
+---
+
+<section class="page-hero">
+  <div class="page-hero-inner">
+    {
+      crumbs.length > 1 && (
+        <nav class="crumbs" aria-label="Breadcrumb">
+          {crumbs.map((c, i) =>
+            i === last ? (
+              <span class="crumb" aria-current="page">
+                {c.name}
+              </span>
+            ) : (
+              <a class="crumb" href={c.url}>
+                {c.name}
+              </a>
+            )
+          )}
+        </nav>
+      )
+    }
+    <h1>{h1}</h1>
+    {lead && <p class="page-lead">{lead}</p>}
+    {hasActions && (
+      <div class="hero-actions">
+        <slot />
+      </div>
+    )}
+  </div>
+</section>

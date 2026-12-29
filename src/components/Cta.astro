@@ -1,0 +1,22 @@
+---
+import { pathFor } from '../i18n/index.js';
+
+const { lang } = Astro.props;
+const contact = pathFor(lang.code, '/contact');
+---
+
+<section class="cta">
+  <div class="container">
+    <div class="cta-inner on-dark">
+      <h2>{lang.ui.ctaTitle}</h2>
+      <p>{lang.ui.ctaDesc}</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href={contact}>{lang.ui.getQuote}</a>
+        <a class="btn btn-outline ltr" href="tel:+8613386537621">
+          {lang.ui.phoneLabel}: +86 133 8653 7621
+        </a>
+      </div>
+      <p class="cta-note">{lang.ui.ctaNote}</p>
+    </div>
+  </div>
+</section>

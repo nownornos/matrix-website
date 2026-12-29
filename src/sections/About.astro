@@ -1,0 +1,70 @@
+---
+import PageHero from '../components/PageHero.astro';
+import Cta from '../components/Cta.astro';
+
+const { lang, pageKey } = Astro.props;
+const a = lang.about;
+---
+
+<PageHero lang={lang} pageKey={pageKey} h1={a.h1} lead={a.lead} />
+
+<section class="section">
+  <div class="container">
+    <div class="prose">
+      <h2 class="sub-title">{a.introTitle}</h2>
+      {a.intro.map((t) => <p>{t}</p>)}
+    </div>
+    <div class="grid-4" style="margin-top:40px">
+      {
+        a.highlights.map((h) => (
+          <div class="stat-card">
+            <strong>{h.number}</strong>
+            <span>{h.label}</span>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">{a.methodTitle}</h2>
+    <p class="section-subtitle">{a.methodLead}</p>
+    <div class="grid-4">
+      {
+        a.methods.map((m, i) => (
+          <div class="card">
+            <span class="method-num" aria-hidden="true">
+              {String(i + 1).padStart(2, '0')}
+            </span>
+            <h3>{m.title}</h3>
+            <p>{m.desc}</p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">{a.aiTitle}</h2>
+    <p class="section-subtitle">{a.aiLead}</p>
+    <div class="grid-3">
+      {
+        a.ai.map((x) => (
+          <div class="card">
+            <span class="card-icon" aria-hidden="true">
+              {x.icon}
+            </span>
+            <h3>{x.title}</h3>
+            <p>{x.desc}</p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<Cta lang={lang} />

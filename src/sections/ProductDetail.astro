@@ -1,0 +1,72 @@
+---
+import PageHero from '../components/PageHero.astro';
+import Faq from '../components/Faq.astro';
+import Cta from '../components/Cta.astro';
+import { pathFor } from '../i18n/index.js';
+
+const { lang, pageKey } = Astro.props;
+const id = pageKey.slice('/products/'.length);
+const d = lang.productDetail[id];
+const p = lang.products[id];
+const contact = pathFor(lang.code, '/contact');
+const productsPath = pathFor(lang.code, '/products');
+---
+
+<PageHero lang={lang} pageKey={pageKey} h1={d.h1} lead={d.lead}>
+  {
+    id === 'mtm' && p.link ? (
+      <a class="btn btn-primary" href={p.link} target="_blank" rel="noopener">
+        {p.linkLabel}
+      </a>
+    ) : (
+      <a class="btn btn-primary" href={contact}>
+        {lang.ui.getQuote}
+      </a>
+    )
+  }
+  <a class="btn btn-outline" href={productsPath}>
+    {lang.ui.breadcrumbProducts}
+  </a>
+</PageHero>
+
+<section class="section">
+  <div class="container">
+    <div class="prose">
+      {d.intro.map((t) => <p>{t}</p>)}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">{d.stepsTitle}</h2>
+    <ol class="steps" style="margin-top:38px">
+      {
+        d.steps.map((s) => (
+          <li>
+            <h3>{s.title}</h3>
+            <p>{s.desc}</p>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">{d.audienceTitle}</h2>
+    <ul class="checks cols-2" style="margin-top:32px">
+      {d.audience.map((a) => <li>{a}</li>)}
+    </ul>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title" style="margin-bottom:32px">{d.faqTitle}</h2>
+    <Faq items={d.faqs} />
+  </div>
+</section>
+
+<Cta lang={lang} />

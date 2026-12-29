@@ -1,0 +1,103 @@
+---
+import PageHero from '../components/PageHero.astro';
+import Faq from '../components/Faq.astro';
+import { pathFor, SITE } from '../i18n/index.js';
+
+const { lang, pageKey } = Astro.props;
+const c = lang.contact;
+const f = c.form;
+const next = SITE + pathFor(lang.code, '/contact-success');
+---
+
+<PageHero lang={lang} pageKey={pageKey} h1={c.h1} lead={c.lead} />
+
+<section class="section">
+  <div class="container contact-grid">
+    <div>
+      <h2 class="sub-title">{c.infoTitle}</h2>
+      <p class="form-desc">{c.responseNote}</p>
+      <div class="info-list">
+        <div class="info-item">
+          <div class="info-icon" aria-hidden="true">💬</div>
+          <div>
+            <h3>{lang.ui.phoneLabel}</h3>
+            <p><a class="ltr" href="tel:+8613386537621">+86 133 8653 7621</a></p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon" aria-hidden="true">✉️</div>
+          <div>
+            <h3>{lang.ui.emailLabel}</h3>
+            <p><a class="ltr" href="mailto:trans@matrix-t.com">trans@matrix-t.com</a></p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon" aria-hidden="true">📍</div>
+          <div>
+            <h3>{lang.ui.addressLabel}</h3>
+            <p>{lang.ui.addressValue}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <h2>{c.formTitle}</h2>
+      <p class="form-desc">{c.formDesc}</p>
+      <form class="contact-form" action="https://formsubmit.co/trans@matrix-t.com" method="POST" accept-charset="UTF-8">
+        <input type="hidden" name="_subject" value={`[Matrix Translation] Website inquiry (${lang.code})`} />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_next" value={next} />
+        <input type="hidden" name="language" value={lang.hreflang} />
+        <div class="form-row">
+          <div class="field">
+            <label for="cf-name">{f.name} *</label>
+            <input id="cf-name" name="name" type="text" required placeholder={f.namePh} autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="cf-company">{f.company}</label>
+            <input id="cf-company" name="company" type="text" placeholder={f.companyPh} autocomplete="organization" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="cf-email">{f.email} *</label>
+            <input id="cf-email" name="email" type="email" required placeholder={f.emailPh} autocomplete="email" />
+          </div>
+          <div class="field">
+            <label for="cf-phone">{f.phone}</label>
+            <input id="cf-phone" name="phone" type="tel" placeholder={f.phonePh} autocomplete="tel" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="cf-pair">{f.pair}</label>
+            <select id="cf-pair" name="pair">
+              <option value="">{f.select}</option>
+              {c.pairOptions.map((o) => <option value={o.v}>{o.l}</option>)}
+            </select>
+          </div>
+          <div class="field">
+            <label for="cf-service">{f.service}</label>
+            <select id="cf-service" name="service">
+              <option value="">{f.select}</option>
+              {c.serviceOptions.map((o) => <option value={o.v}>{o.l}</option>)}
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="cf-message">{f.message} *</label>
+          <textarea id="cf-message" name="message" rows="5" required placeholder={f.messagePh}></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">{f.submit}</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title" style="margin-bottom:32px">{c.faqsTitle}</h2>
+    <Faq items={c.faqs} />
+  </div>
+</section>

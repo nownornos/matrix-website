@@ -1,0 +1,18 @@
+---
+import PageHero from '../components/PageHero.astro';
+import Faq from '../components/Faq.astro';
+import Cta from '../components/Cta.astro';
+
+const { lang, pageKey } = Astro.props;
+const f = lang.faq;
+---
+
+<PageHero lang={lang} pageKey={pageKey} h1={f.h1} lead={f.lead} />
+
+<section class="section">
+  <div class="container">
+    <Faq items={f.items} />
+  </div>
+</section>
+
+<Cta lang={lang} />
