@@ -1,11 +1,19 @@
 ---
+import { SITE, DESCRIPTIONS, LANG_META, pageKey, pathFor, canonicalFor, alternatesFor, jsonLd } from '../seo.js';
+
 export interface Props {
   title: string;
   description?: string;
   lang?: string;
 }
 
-const { title, description = 'マトリックス翻訳サービス - 日本語・英語専門翻訳ソリューション', lang = 'ja' } = Astro.props;
+const { title, description, lang = 'ja' } = Astro.props;
+const key = pageKey(Astro.url.pathname);
+const canonical = canonicalFor('ja', key);
+const desc = description || DESCRIPTIONS.ja[key] || DESCRIPTIONS.ja['/'];
+const alternates = alternatesFor(key);
+const ld = JSON.stringify(jsonLd('ja', key));
+const noindex = key === '/contact-success';
 ---
 
 <!doctype html>
@@ -13,10 +21,26 @@ const { title, description = 'マトリックス翻訳サービス - 日本語�
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content={description} />
+    <meta name="description" content={desc} />
     <meta name="keywords" content="翻訳,日本語翻訳,英語翻訳,翻訳会社,杭州翻訳,用語集,AI翻訳,ポストエディット" />
+    <link rel="canonical" href={canonical} />
+    {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="マトリックス翻訳サービス" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={SITE + '/logo.jpg'} />
+    <meta property="og:locale" content={LANG_META.ja.og} />
+    <meta property="og:locale:alternate" content={LANG_META.zh.og} />
+    <meta property="og:locale:alternate" content={LANG_META.en.og} />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={desc} />
     <link rel="icon" type="image/png" href="/logo_small.png" />
     <title>{title}</title>
+    <script type="application/ld+json" set:html={ld} />
   </head>
   <body>
     <header class="site-header">
@@ -36,11 +60,11 @@ const { title, description = 'マトリックス翻訳サービス - 日本語�
           <li><a href="/ja/recruit">採用情報</a></li>
         </ul>
         <div class="lang-switch">
-          <a href="/">中</a>
+          <a href={pathFor('zh', key)}>中</a>
           <span>/</span>
-          <a href="/en">EN</a>
+          <a href={pathFor('en', key)}>EN</a>
           <span>/</span>
-          <a href="/ja" class="active">日</a>
+          <a href={pathFor('ja', key)} class="active">日</a>
         </div>
       </nav>
     </header>

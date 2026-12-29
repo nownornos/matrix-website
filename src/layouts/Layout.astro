@@ -1,11 +1,19 @@
 ---
+import { SITE, DESCRIPTIONS, LANG_META, pageKey, pathFor, canonicalFor, alternatesFor, jsonLd } from '../seo.js';
+
 export interface Props {
   title: string;
   description?: string;
   lang?: string;
 }
 
-const { title, description = '杭州矩阵翻译服务有限公司 - 专注于日中英翻译的专业解决方案', lang = 'zh-CN' } = Astro.props;
+const { title, description, lang = 'zh-CN' } = Astro.props;
+const key = pageKey(Astro.url.pathname);
+const canonical = canonicalFor('zh', key);
+const desc = description || DESCRIPTIONS.zh[key] || DESCRIPTIONS.zh['/'];
+const alternates = alternatesFor(key);
+const ld = JSON.stringify(jsonLd('zh', key));
+const noindex = key === '/contact-success';
 ---
 
 <!doctype html>
@@ -13,10 +21,26 @@ const { title, description = '杭州矩阵翻译服务有限公司 - 专注于�
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content={description} />
+    <meta name="description" content={desc} />
     <meta name="keywords" content="翻译,日中翻译,英中翻译,翻译公司,杭州翻译,术语库,AI翻译,译后编辑" />
+    <link rel="canonical" href={canonical} />
+    {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="杭州矩阵翻译服务有限公司" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={SITE + '/logo.jpg'} />
+    <meta property="og:locale" content={LANG_META.zh.og} />
+    <meta property="og:locale:alternate" content={LANG_META.en.og} />
+    <meta property="og:locale:alternate" content={LANG_META.ja.og} />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={desc} />
     <link rel="icon" type="image/png" href="/logo_small.png" />
     <title>{title}</title>
+    <script type="application/ld+json" set:html={ld} />
   </head>
   <body>
     <header class="site-header">
@@ -36,11 +60,11 @@ const { title, description = '杭州矩阵翻译服务有限公司 - 专注于�
           <li><a href="/recruit">人才招聘</a></li>
         </ul>
         <div class="lang-switch">
-          <a href="/" class="active">中</a>
+          <a href={pathFor('zh', key)} class="active">中</a>
           <span>/</span>
-          <a href="/en">EN</a>
+          <a href={pathFor('en', key)}>EN</a>
           <span>/</span>
-          <a href="/ja">日</a>
+          <a href={pathFor('ja', key)}>日</a>
         </div>
       </nav>
     </header>
