@@ -1,3 +1,4 @@
+import landings from './landings/de.js';
 // Deutsch (/de/)
 export default {
   code: 'de',
@@ -20,6 +21,7 @@ export default {
     faq: 'FAQ',
     pricing: 'Preise',
     contact: 'Kontakt',
+    recruit: 'Karriere',
   },
   ui: {
     getQuote: 'Angebot anfordern →',
@@ -32,8 +34,10 @@ export default {
     backHome: 'Zurück zur Startseite',
     phoneLabel: 'WeChat/Telefon',
     emailLabel: 'E-Mail',
-    addressLabel: 'Adresse',
+    addressLabel: 'Büroadresse',
     addressValue: 'Macheng Road 8, Bezirk Xihu, Hangzhou, Zhejiang, China',
+    regAddressLabel: 'Eingetragener Sitz',
+    regAddressValue: 'Juye Road 28, Bezirk Binjiang, Hangzhou, Zhejiang, China',
     ctaTitle: 'Bereit für Ihr Übersetzungsprojekt?',
     ctaDesc: 'Ob dringendes Einzeldokument oder langfristige Partnerschaft — wir bieten eine professionelle Lösung für Ihre Anforderungen.',
     ctaNote: 'Angebot innerhalb von 1 Werktag · Alle Übersetzer unterzeichnen NDAs',
@@ -146,7 +150,7 @@ export default {
     topicsTitle: 'Themenschwerpunkte',
     topicsLead: 'Detaillierte Leistungsseiten nach Sprachpaar, Branche und Bedarf',
   },
-  landings: {},
+  landings,
   products: {
     h1: 'Eigene Produkte',
     lead: 'Selbst entwickelt für starke Übersetzungen – Technologie sichert Qualität',
@@ -347,5 +351,23 @@ export default {
       lead: 'Vielen Dank für Ihre Anfrage! Wir haben Ihre Übersetzungsanfrage erhalten und melden uns innerhalb von 1 Werktag.',
       back: 'Zurück zur Startseite →',
     },
+  },
+  recruit: {
+    h1: 'Karriere',
+    lead: 'Werden Sie Teil von Matrix Translation und bauen Sie unsere Inlands- und Auslandsmärkte mit auf',
+    positionsTitle: 'Offene Stellen',
+    positionsLead: 'Alle Stellen sind Teilzeit und für remote Zusammenarbeit geeignet',
+    positions: [
+      { title: 'Teilzeit-Marketingfachkraft Inland (China)', tag: 'Teilzeit', location: '📍 Hangzhou / Remote', type: '💼 Teilzeit', desc: 'Akquise inländischer Kunden und Geschäftsentwicklung: Telefonakquise, Nachverfolgung von Messekontakten und Partnerschaftsgespräche. Erfahrung in der Übersetzungs- oder Sprachdienstleistungsbranche und in der Kundenentwicklung von Vorteil.' },
+      { title: 'Teilzeit-Marketingfachkraft Ausland (Englisch)', tag: 'Teilzeit', location: '📍 Remote', type: '💼 Teilzeit', desc: 'Kundenentwicklung in englischsprachigen Märkten per E-Mail, Telefon und Online-Kanälen. Fließendes Englisch; Erfahrung im internationalen Vertrieb oder in der Telefonakquise von Vorteil.' },
+      { title: 'Teilzeit-Marketingfachkraft Ausland (Japanisch)', tag: 'Teilzeit', location: '📍 Remote', type: '💼 Teilzeit', desc: 'Kundenentwicklung im japanischen Markt per E-Mail, Telefon und Online-Kanälen. Fließendes Japanisch (JLPT N1 oder gleichwertig); Erfahrung im Japan-Vertrieb von Vorteil.' },
+    ],
+    applyTitle: 'So bewerben Sie sich',
+    applyLead: 'Kontaktieren Sie uns über einen der folgenden Wege',
+    emailTitle: 'Bewerbung per E-Mail',
+    emailDesc: 'Senden Sie Ihren Lebenslauf an trans@matrix-t.com<br/>Betreff: Bewerbung Marketing – Position – Name',
+    phoneTitle: 'WeChat / Telefon',
+    phoneDesc: '13386537621<br/>Fragen zur Stelle gerne direkt stellen',
+    note: '📌 Bitte angeben: Name, gewünschte Position, relevante Marketing-Erfahrung, Sprachkenntnisse, Verfügbarkeit und Kontaktdaten.',
   },
 };

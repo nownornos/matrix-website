@@ -1,3 +1,4 @@
+import landings from './landings/fr.js';
 // Français (/fr/)
 export default {
   code: 'fr',
@@ -20,6 +21,7 @@ export default {
     faq: 'FAQ',
     pricing: 'Tarifs',
     contact: 'Contact',
+    recruit: 'Carrières',
   },
   ui: {
     getQuote: 'Demander un devis →',
@@ -32,8 +34,10 @@ export default {
     backHome: 'Retour à l’accueil',
     phoneLabel: 'WeChat/Téléphone',
     emailLabel: 'E-mail',
-    addressLabel: 'Adresse',
+    addressLabel: 'Adresse du bureau',
     addressValue: 'N° 8, rue Macheng, district de Xihu, Hangzhou, Chine',
+    regAddressLabel: 'Siège social',
+    regAddressValue: 'N° 28, rue Juye, district de Binjiang, Hangzhou, Chine',
     ctaTitle: 'Prêt à lancer votre projet de traduction ?',
     ctaDesc: 'D’un document urgent à un partenariat de long terme, nous proposons une solution professionnelle adaptée à vos besoins.',
     ctaNote: 'Devis sous 1 jour ouvré · Tous les traducteurs signent un NDA',
@@ -146,7 +150,7 @@ export default {
     topicsTitle: 'Services phares',
     topicsLead: 'Consultez les pages détaillées par paire de langues, secteur et besoin',
   },
-  landings: {},
+  landings,
   products: {
     h1: 'Produits maison',
     lead: 'Développés en interne pour mieux traduire – la technologie au service de la qualité',
@@ -347,5 +351,23 @@ export default {
       lead: 'Merci de nous avoir contactés ! Nous avons reçu votre demande et vous répondrons sous 1 jour ouvré.',
       back: 'Retour à l’accueil →',
     },
+  },
+  recruit: {
+    h1: 'Carrières',
+    lead: 'Rejoignez Matrix Translation pour développer nos marchés nationaux et internationaux',
+    positionsTitle: 'Postes ouverts',
+    positionsLead: 'Tous les postes sont à temps partiel et compatibles avec le télétravail',
+    positions: [
+      { title: 'Chargé(e) marketing marché national (Chine) – temps partiel', tag: 'Temps partiel', location: '📍 Hangzhou / télétravail', type: '💼 Temps partiel', desc: 'Développer la clientèle nationale et les affaires : prospection téléphonique, suivi des contacts de salon et négociation de partenariats. Expérience dans la traduction ou les services linguistiques et en développement client appréciée.' },
+      { title: 'Chargé(e) marketing marchés anglophones – temps partiel', tag: 'Temps partiel', location: '📍 Télétravail', type: '💼 Temps partiel', desc: 'Développer des clients sur les marchés anglophones par e-mail, téléphone et canaux en ligne. Anglais courant ; expérience en développement commercial international ou en téléprospection appréciée.' },
+      { title: 'Chargé(e) marketing marché japonais – temps partiel', tag: 'Temps partiel', location: '📍 Télétravail', type: '💼 Temps partiel', desc: 'Développer des clients sur le marché japonais par e-mail, téléphone et canaux en ligne. Japonais courant (JLPT N1 ou équivalent) ; expérience en développement commercial au Japon appréciée.' },
+    ],
+    applyTitle: 'Comment postuler',
+    applyLead: 'Contactez-nous par l’un des moyens suivants',
+    emailTitle: 'Candidature par e-mail',
+    emailDesc: 'Envoyez votre CV à trans@matrix-t.com<br/>Objet : Candidature marketing – Poste – Nom',
+    phoneTitle: 'WeChat / téléphone',
+    phoneDesc: '13386537621<br/>N’hésitez pas à demander des détails sur le poste',
+    note: '📌 Merci d’indiquer : nom, poste visé, expérience marketing pertinente, niveau de langue, disponibilité et coordonnées.',
   },
 };

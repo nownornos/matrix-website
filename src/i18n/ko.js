@@ -1,3 +1,4 @@
+import landings from './landings/ko.js';
 // 한국어 (/ko/)
 export default {
   code: 'ko',
@@ -20,6 +21,7 @@ export default {
     faq: '자주 묻는 질문',
     pricing: '가격 안내',
     contact: '문의하기',
+    recruit: '채용',
   },
   ui: {
     getQuote: '견적 받기 →',
@@ -32,8 +34,10 @@ export default {
     backHome: '홈으로 돌아가기',
     phoneLabel: '위챗/전화',
     emailLabel: '이메일',
-    addressLabel: '주소',
+    addressLabel: '사무실 주소',
     addressValue: '중국 절강성 항저우시 서호구 마청로 8호',
+    regAddressLabel: '등록 주소',
+    regAddressValue: '중국 절강성 항저우시 빈장구 쥐예로 28호',
     ctaTitle: '번역 프로젝트를 시작하실 준비가 되셨나요?',
     ctaDesc: '긴급한 단일 문서든 장기 번역 파트너십이든, 요구에 맞는 전문 솔루션을 제공합니다.',
     ctaNote: '영업일 기준 1일 내 견적 회신 · 모든 번역사 NDA 체결',
@@ -146,7 +150,7 @@ export default {
     topicsTitle: '주요 서비스',
     topicsLead: '언어 조합, 업종, 필요에 따라 자세한 서비스 내용을 확인하세요',
   },
-  landings: {},
+  landings,
   products: {
     h1: '자체 제품',
     lead: '자체 개발로 번역을 지원 — 기술이 품질을 지킵니다',
@@ -347,5 +351,23 @@ export default {
       lead: '문의해 주셔서 감사합니다. 번역 요청을 접수했으며 영업일 기준 1일 내에 연락드리겠습니다.',
       back: '홈으로 돌아가기 →',
     },
+  },
+  recruit: {
+    h1: '채용',
+    lead: 'Matrix Translation에서 국내외 시장을 함께 확장할 인재를 찾습니다',
+    positionsTitle: '모집 직무',
+    positionsLead: '모든 직무는 파트타임이며 원격 협업이 가능합니다',
+    positions: [
+      { title: '파트타임 마케터 – 국내 시장(중국)', tag: '파트타임', location: '📍 항저우 / 원격', type: '💼 파트타임', desc: '국내 고객 개발과 사업 확장: 전화 영업, 전시회 고객 후속 관리, 파트너십 협의. 번역·언어 서비스 업계 경험과 고객 개발 경험자 우대.' },
+      { title: '파트타임 마케터 – 해외 시장(영어)', tag: '파트타임', location: '📍 원격', type: '💼 파트타임', desc: '이메일, 전화, 온라인 채널로 영어권 시장 고객 개발. 유창한 영어; 해외 영업 또는 텔레마케팅 경험자 우대.' },
+      { title: '파트타임 마케터 – 해외 시장(일본어)', tag: '파트타임', location: '📍 원격', type: '💼 파트타임', desc: '이메일, 전화, 온라인 채널로 일본 시장 고객 개발. 유창한 일본어(JLPT N1 또는 동등 수준); 일본 대상 영업 경험자 우대.' },
+    ],
+    applyTitle: '지원 방법',
+    applyLead: '아래 방법 중 하나로 연락해 주세요',
+    emailTitle: '이메일 지원',
+    emailDesc: '이력서를 trans@matrix-t.com으로 보내주세요<br/>제목: 지원 – 직무 – 이름',
+    phoneTitle: 'WeChat / 전화',
+    phoneDesc: '13386537621<br/>직무 관련 문의를 환영합니다',
+    note: '📌 이름, 지원 직무, 관련 마케팅 경력, 언어 능력, 가능한 시간, 연락처를 함께 기재해 주세요.',
   },
 };

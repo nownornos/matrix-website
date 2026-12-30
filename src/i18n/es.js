@@ -1,3 +1,4 @@
+import landings from './landings/es.js';
 // Español (/es/)
 export default {
   code: 'es',
@@ -20,6 +21,7 @@ export default {
     faq: 'Preguntas frecuentes',
     pricing: 'Precios',
     contact: 'Contacto',
+    recruit: 'Empleo',
   },
   ui: {
     getQuote: 'Solicitar presupuesto →',
@@ -32,8 +34,10 @@ export default {
     backHome: 'Volver al inicio',
     phoneLabel: 'WeChat/Teléfono',
     emailLabel: 'Correo electrónico',
-    addressLabel: 'Dirección',
+    addressLabel: 'Dirección de oficina',
     addressValue: 'Calle Macheng 8, distrito de Xihu, Hangzhou, China',
+    regAddressLabel: 'Domicilio social',
+    regAddressValue: 'Calle Juye 28, distrito de Binjiang, Hangzhou, China',
     ctaTitle: '¿Listo para empezar su proyecto de traducción?',
     ctaDesc: 'Desde un documento urgente hasta una colaboración a largo plazo, ofrecemos una solución profesional adaptada a sus necesidades.',
     ctaNote: 'Presupuesto en 1 día hábil · Todos los traductores firman NDA',
@@ -146,7 +150,7 @@ export default {
     topicsTitle: 'Servicios destacados',
     topicsLead: 'Consulte las páginas detalladas por combinación de idiomas, sector y necesidad',
   },
-  landings: {},
+  landings,
   products: {
     h1: 'Productos propios',
     lead: 'Desarrollados internamente para potenciar la traducción: la tecnología protege la calidad',
@@ -347,5 +351,23 @@ export default {
       lead: '¡Gracias por contactarnos! Hemos recibido su solicitud y le responderemos en 1 día hábil.',
       back: 'Volver al inicio →',
     },
+  },
+  recruit: {
+    h1: 'Empleo',
+    lead: 'Únete a Matrix Translation para desarrollar nuestros mercados nacional e internacional',
+    positionsTitle: 'Puestos vacantes',
+    positionsLead: 'Todos los puestos son a tiempo parcial y compatibles con trabajo remoto',
+    positions: [
+      { title: 'Especialista de marketing mercado nacional (China) – tiempo parcial', tag: 'Tiempo parcial', location: '📍 Hangzhou / remoto', type: '💼 Tiempo parcial', desc: 'Desarrollo de clientes nacionales y expansión comercial: llamadas de prospección, seguimiento de contactos de ferias y negociación de alianzas. Se valora experiencia en traducción o servicios lingüísticos y en captación de clientes.' },
+      { title: 'Especialista de marketing mercados angloparlantes – tiempo parcial', tag: 'Tiempo parcial', location: '📍 Remoto', type: '💼 Tiempo parcial', desc: 'Desarrollo de clientes en mercados de habla inglesa por correo, teléfono y canales en línea. Inglés fluido; se valora experiencia en desarrollo comercial internacional o telemarketing.' },
+      { title: 'Especialista de marketing mercado japonés – tiempo parcial', tag: 'Tiempo parcial', location: '📍 Remoto', type: '💼 Tiempo parcial', desc: 'Desarrollo de clientes en el mercado japonés por correo, teléfono y canales en línea. Japonés fluido (JLPT N1 o equivalente); se valora experiencia en desarrollo comercial en Japón.' },
+    ],
+    applyTitle: 'Cómo postularse',
+    applyLead: 'Contáctanos por cualquiera de estos medios',
+    emailTitle: 'Postulación por correo',
+    emailDesc: 'Envía tu CV a trans@matrix-t.com<br/>Asunto: Postulación marketing – Puesto – Nombre',
+    phoneTitle: 'WeChat / teléfono',
+    phoneDesc: '13386537621<br/>Puedes consultar los detalles del puesto',
+    note: '📌 Indica: nombre, puesto solicitado, experiencia relevante en marketing, nivel de idiomas, disponibilidad y datos de contacto.',
   },
 };

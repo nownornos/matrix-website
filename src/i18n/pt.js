@@ -1,3 +1,4 @@
+import landings from './landings/pt.js';
 // Português (/pt/)
 export default {
   code: 'pt',
@@ -20,6 +21,7 @@ export default {
     faq: 'Perguntas frequentes',
     pricing: 'Preços',
     contact: 'Contato',
+    recruit: 'Carreiras',
   },
   ui: {
     getQuote: 'Solicitar orçamento →',
@@ -32,8 +34,10 @@ export default {
     backHome: 'Voltar ao início',
     phoneLabel: 'WeChat/Telefone',
     emailLabel: 'E-mail',
-    addressLabel: 'Endereço',
+    addressLabel: 'Endereço do escritório',
     addressValue: 'Rua Macheng 8, distrito de Xihu, Hangzhou, China',
+    regAddressLabel: 'Sede registrada',
+    regAddressValue: 'Rua Juye 28, distrito de Binjiang, Hangzhou, China',
     ctaTitle: 'Pronto para começar seu projeto de tradução?',
     ctaDesc: 'De um documento urgente a uma parceria de longo prazo, oferecemos uma solução profissional sob medida.',
     ctaNote: 'Orçamento em até 1 dia útil · Todos os tradutores assinam NDA',
@@ -146,7 +150,7 @@ export default {
     topicsTitle: 'Serviços em destaque',
     topicsLead: 'Veja as páginas detalhadas por par de idiomas, setor e necessidade',
   },
-  landings: {},
+  landings,
   products: {
     h1: 'Produtos próprios',
     lead: 'Desenvolvidos internamente para fortalecer a tradução — tecnologia protegendo a qualidade',
@@ -347,5 +351,23 @@ export default {
       lead: 'Obrigado por entrar em contato! Recebemos sua solicitação e responderemos em até 1 dia útil.',
       back: 'Voltar ao início →',
     },
+  },
+  recruit: {
+    h1: 'Carreiras',
+    lead: 'Junte-se à Matrix Translation para desenvolver nossos mercados nacional e internacional',
+    positionsTitle: 'Vagas abertas',
+    positionsLead: 'Todas as vagas são de meio período e compatíveis com trabalho remoto',
+    positions: [
+      { title: 'Especialista de marketing mercado nacional (China) – meio período', tag: 'Meio período', location: '📍 Hangzhou / remoto', type: '💼 Meio período', desc: 'Desenvolvimento de clientes nacionais e expansão comercial: prospecção telefônica, acompanhamento de contatos de feiras e negociação de parcerias. Experiência em tradução ou serviços linguísticos e captação de clientes é diferencial.' },
+      { title: 'Especialista de marketing mercados de língua inglesa – meio período', tag: 'Meio período', location: '📍 Remoto', type: '💼 Meio período', desc: 'Desenvolvimento de clientes em mercados de língua inglesa por e-mail, telefone e canais on-line. Inglês fluente; experiência em desenvolvimento comercial internacional ou telemarketing é diferencial.' },
+      { title: 'Especialista de marketing mercado japonês – meio período', tag: 'Meio período', location: '📍 Remoto', type: '💼 Meio período', desc: 'Desenvolvimento de clientes no mercado japonês por e-mail, telefone e canais on-line. Japonês fluente (JLPT N1 ou equivalente); experiência em desenvolvimento comercial no Japão é diferencial.' },
+    ],
+    applyTitle: 'Como se candidatar',
+    applyLead: 'Entre em contato por um dos meios abaixo',
+    emailTitle: 'Candidatura por e-mail',
+    emailDesc: 'Envie seu currículo para trans@matrix-t.com<br/>Assunto: Candidatura marketing – Vaga – Nome',
+    phoneTitle: 'WeChat / telefone',
+    phoneDesc: '13386537621<br/>Fique à vontade para tirar dúvidas sobre a vaga',
+    note: '📌 Informe: nome, vaga pretendida, experiência relevante em marketing, proficiência linguística, disponibilidade e contato.',
   },
 };

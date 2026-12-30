@@ -26,6 +26,19 @@ const ORG = {
     addressRegion: '浙江省',
     addressCountry: 'CN',
   },
+  // Registered (legal) address differs from the office address; expose both so
+  // search engines and business directories see a consistent explanation.
+  location: {
+    '@type': 'Place',
+    name: 'Registered office',
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: '滨江区聚业路28号',
+      addressLocality: '杭州市',
+      addressRegion: '浙江省',
+      addressCountry: 'CN',
+    },
+  },
   contactPoint: {
     '@type': 'ContactPoint',
     telephone: '+86-13386537621',
